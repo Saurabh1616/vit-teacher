@@ -1,0 +1,24 @@
+{
+  "name": "vit-teacher",
+  "version": "1.0.0",
+  "description": "Faculty Directory for VIT Bhopal",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://x-access-token:ghs_ryqxPawmeLwbu2UKsRnd3qLvpXzUZj1HJuJG@github.com/Saurabh1616/vit-teacher.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Saurabh1616/vit-teacher/issues"
+  },
+  "homepage": "https://github.com/Saurabh1616/vit-teacher#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
