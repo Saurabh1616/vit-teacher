@@ -95,7 +95,7 @@
   <header class="site-header">
     <p class="header-eyebrow">VIT Bhopal University</p>
     <h1 class="header-title">Faculty <span>Directory</span></h1>
-    <p class="header-subtitle">Made by Saurabh Rajpoot </p>
+    <p class="header-subtitle">Made by Saurabh Rajpoot</p>
     <div class="search-wrapper">
       <div class="search-inner">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -133,8 +133,8 @@
   </footer>
 
 <script>
-const D=[
-// ── AB01 ──
+const rawD = [
+// ── Original Codebase Records ──
 {n:"Anita Yadav",c:"AB01 A-315",p:"9977588551"},
 {n:"Avirup Das",c:"AB01 A-313",p:"9674927124"},
 {n:"Badla Pawan Babu",c:"AB01 B-410",p:"9030539752"},
@@ -320,7 +320,6 @@ const D=[
 {n:"SDC Team",c:"AB01 AB-311",p:"-"},
 {n:"Udai Kumar",c:"AB01 C-537",p:"7651914458"},
 {n:"Vijendra Singh Bramhe",c:"AB01 C-505",p:"8954675017"},
-// ── AB02 ──
 {n:"Dr. A V R Mayuri",c:"AB02 S-209",p:"9441438843"},
 {n:"Dr. A. Baseera",c:"AB02 FC306",p:"-"},
 {n:"Dr. Aanjan Kumar",c:"AB02 FC322",p:"-"},
@@ -432,7 +431,6 @@ const D=[
 {n:"Dr. Virendra Singh Kushwah",c:"AB02 S-212",p:"-"},
 {n:"Mr. Javed Khan Sheikh",c:"AB02 FC315",p:"-"},
 {n:"Ms. Adyasha Sahu",c:"AB02 S-223",p:"8984235974"},
-// ── Miscellaneous ──
 {n:"Dr. Anirban Bhowmick",c:"-",p:"9547155428"},
 {n:"Dr. Hariharasitaraman S",c:"-",p:"9940295262"},
 {n:"Dr. J Manikandan",c:"-",p:"7871114176 / 9842221962"},
@@ -443,15 +441,221 @@ const D=[
 {n:"Dr. Yogesh Shukla",c:"Admission office",p:"9479877102"},
 {n:"Mr. Anil Mewada",c:"-",p:"9131094751"},
 {n:"Rajendra Mahanandia",c:"-",p:"9438659192"},
+
+// ── Image Data Extracted ──
+{n:"Dr. E Nirmala",c:"AB02 AB009 G13",p:"-"},
+{n:"Dr. N.Kanniya Raja",c:"AB02 AB009 G15",p:"-"},
+{n:"Dr. K.Murugeswari",c:"AB02 AB009 G16",p:"-"},
+{n:"Dr Gunjan Ansari",c:"AB02 AB009 G17",p:"-"},
+{n:"Dr Dheresh Soni",c:"AB02 AB009 G18",p:"-"},
+{n:"Dr Vikas Panthi",c:"AB02 AB009 G19",p:"-"},
+{n:"Dr Sasmita Padhy",c:"AB02 AB009 G20",p:"-"},
+{n:"Dr Preetam Suman",c:"AB02 AB009 G21",p:"-"},
+{n:"Dr.Sandeep Monga",c:"AB02 AB009 G22",p:"-"},
+{n:"Dr Pushpinder Singh Patheja",c:"AB02 AB009 G24",p:"-"},
+{n:"Dr. Ravi Verma",c:"AB02 AB012 G13",p:"-"},
+{n:"Dr.Senthilkumar",c:"AB02 AB012 G16",p:"-"},
+{n:"Mr.G.Ganesan",c:"AB02 AB012 G17",p:"-"},
+{n:"Dr. Ram Kumar",c:"AB02 AB012 G18",p:"-"},
+{n:"Dr.Daood Saleem",c:"AB02 AB012 G19",p:"-"},
+{n:"Dr. Chandan Kumar Behera",c:"AB02 AB012 G20",p:"-"},
+{n:"Dr.Baseera A",c:"AB02 AB012 G23",p:"-"},
+{n:"Dr.Manorma Chouhan",c:"AB02 AB012 G24",p:"-"},
+{n:"Dr. Priscilla Dinkar Moyya",c:"AB02 AB026 G01",p:"-"},
+{n:"Dr. Anju Shukla",c:"AB02 AB026 G02",p:"-"},
+{n:"Dr. Manoj Kumar",c:"AB02 AB026 G03",p:"-"},
+{n:"Dr.Siddharth Singh Chouhan",c:"AB02 AB026 G04",p:"-"},
+{n:"Dr.Subash Chandra Bose",c:"AB02 AB026 G05",p:"-"},
+{n:"Dr. S Devaraju",c:"AB02 AB026 G06",p:"-"},
+{n:"Dr. Shahana Gajala Qureshi",c:"AB02 AB026 G07",p:"-"},
+{n:"Dr. Ajay Kumar Phulre",c:"AB02 AB026 G08",p:"-"},
+{n:"Dr. Sreevani Maddukuri",c:"AB02 AB026 G09",p:"-"},
+{n:"Dr. Abha Trivedi",c:"AB02 AB026 G10",p:"-"},
+{n:"Dr. Paras Jain",c:"AB02 AB026 G11",p:"-"},
+{n:"Dr. Pon Harshavardhanan",c:"AB02 AB029 G01",p:"-"},
+{n:"Dr. D. Saravanan",c:"AB02 AB029 G03",p:"-"},
+{n:"Dr.Venkat Prasad Padhy",c:"AB02 AB029 G04",p:"-"},
+{n:"Dr.Venkateswara Rao",c:"AB02 AB029 G05",p:"-"},
+{n:"Dr. Jitendra Pratap Singh",c:"AB02 AB029 G06",p:"-"},
+{n:"Dr. Adarsh Patel",c:"AB02 AB029 G07",p:"-"},
+{n:"Dr. Abha Sharma",c:"AB02 AB029 G08",p:"-"},
+{n:"Dr. Rudra Kalyan Nayak",c:"AB02 AB029 G09",p:"-"},
+{n:"Dr Komarasamy G",c:"AB02 AB029 G10",p:"-"},
+{n:"Dr. Rajit Nair",c:"AB02 AB029 G11",p:"-"},
+{n:"Dr Pradeep Kumar Mishra",c:"AB02 AB029 G12",p:"-"},
+{n:"Dr Bubai Manna",c:"AB02 AB108 113",p:"-"},
+{n:"Dr Amit Abhishek",c:"AB02 AB108 114",p:"-"},
+{n:"Dr Mamta Patnakar",c:"AB02 AB108 115",p:"-"},
+{n:"Dr Pravindra",c:"AB02 AB108 116",p:"-"},
+{n:"Dr Shailendra",c:"AB02 AB108 117",p:"-"},
+{n:"Dr Neeraj Sahoo",c:"AB02 AB108 119",p:"-"},
+{n:"Dr.G.R. Hemalakshmi",c:"AB02 AB108 120",p:"-"},
+{n:"Dr. N.B. Prakash",c:"AB02 AB108 121",p:"-"},
+{n:"Dr Neha Rathore",c:"AB02 AB108 122",p:"-"},
+{n:"Dr Neeraj Sharma",c:"AB02 AB108 123",p:"-"},
+{n:"Dr Santhosh Kumar Sahoo",c:"AB02 AB108 124",p:"-"},
+{n:"Dr.Velmurugan L",c:"AB02 AB125 102",p:"-"},
+{n:"Dr Sivabalan KR",c:"AB02 AB125 103",p:"-"},
+{n:"Dr. Harshlata Vishwakarma",c:"AB02 AB125 104",p:"-"},
+{n:"Mrs. Garima Jain",c:"AB02 AB125 105",p:"-"},
+{n:"Dr Anjali Mathur",c:"AB02 AB125 106",p:"-"},
+{n:"Mr. Vikas Pai Veelon",c:"AB02 AB125 107",p:"-"},
+{n:"Dr Devraj Vishnu",c:"AB02 AB125 108",p:"-"},
+{n:"Mr. Sanat Jain",c:"AB02 AB125 109",p:"-"},
+{n:"Dr. Amrita Parashar",c:"AB02 AB125 110",p:"-"},
+{n:"Dr.S.Poonkuntran",c:"AB02 AB111 113",p:"-"},
+{n:"Dr Aanjan Kumar",c:"AB02 AB111 114",p:"-"},
+{n:"Dr. M K Jayanthi Kannan",c:"AB02 AB111 115",p:"-"},
+{n:"Mr.Vishel Singh Bhati",c:"AB02 AB111 117",p:"-"},
+{n:"Mr.Sumi Bhatnagar Digital",c:"AB02 AB111 118",p:"-"},
+{n:"Dr. Nilamadhab Mishra",c:"AB02 AB111 119",p:"-"},
+{n:"Dr. Anil Kumar Yadav",c:"AB02 AB111 120",p:"-"},
+{n:"Dr. Abdul Rahman",c:"AB02 AB111 121",p:"-"},
+{n:"Dr. Lakshmi D.",c:"AB02 AB111 122",p:"-"},
+{n:"Dr. Sajjad Ahmed",c:"AB02 AB111 123",p:"-"},
+{n:"Dr. Trapti Sharma",c:"AB02 AB111 124",p:"-"},
+{n:"Mr.M Suresh",c:"AB02 AB229 201",p:"-"},
+{n:"Dr. Irfan Alam",c:"AB02 AB229 202",p:"-"},
+{n:"Dr.Vijay Birchha",c:"AB02 AB229 203",p:"-"},
+{n:"Dr.Anand Motwani",c:"AB02 AB229 204",p:"-"},
+{n:"Dr. Hemraj S.L.",c:"AB02 AB229 205",p:"-"},
+{n:"Dr.Hariharan R",c:"AB02 AB229 207",p:"-"},
+{n:"Dr.S.Periyanayagi",c:"AB02 AB229 208",p:"-"},
+{n:"Dr A V R Mayuri",c:"AB02 AB229 209",p:"-"},
+{n:"Dr. Jyothi Chouhan",c:"AB02 AB229 210",p:"-"},
+{n:"Dr.Virendra Singh Kushwah",c:"AB02 AB229 212",p:"-"},
+{n:"Dr.Rakesh Shrivastava",c:"AB02 AB212 213",p:"-"},
+{n:"Ms.Vandana Shakya",c:"AB02 AB212 214",p:"-"},
+{n:"Mr.Mithun Singh",c:"AB02 AB212 215",p:"-"},
+{n:"Dr Ankur Jain",c:"AB02 AB212 216",p:"-"},
+{n:"Dr.Jalaluddin Khan",c:"AB02 AB212 218",p:"-"},
+{n:"Dr Sadhna",c:"AB02 AB212 219",p:"-"},
+{n:"Dr. Rizwan Ur Rahman",c:"AB02 AB212 220",p:"-"},
+{n:"Dr.Vivek Parashar",c:"AB02 AB212 221",p:"-"},
+{n:"Dr.Mohd Rafi Lone",c:"AB02 AB212 222",p:"-"},
+{n:"Dr.Satyendra Singh",c:"AB02 AB212 223",p:"-"},
+{n:"Dr. Praveen Lalwani",c:"AB02 AB212 224",p:"-"},
+{n:"Dr.Gaurav Soni",c:"AB02 AB329 301",p:"-"},
+{n:"Dr.Devraj Vishnu",c:"AB02 AB329 302",p:"-"},
+{n:"Dr Nilesh Kunhare",c:"AB02 AB329 303",p:"-"},
+{n:"Dr Jay Prakash Maurya",c:"AB02 AB329 304",p:"-"},
+{n:"Dr Ashfaq Ahmad Najar",c:"AB02 AB329 305",p:"-"},
+{n:"Mrs.Pavithra Rathinavel",c:"AB02 AB329 306",p:"-"},
+{n:"Dr.R.Velmani",c:"AB02 AB329 307",p:"-"},
+{n:"Dr. Suneet Joshi",c:"AB02 AB329 308",p:"-"},
+{n:"Mrs.Vaishanavi S",c:"AB02 AB329 310",p:"-"},
+{n:"Dr Vinesh Kumar",c:"AB02 AB329 311",p:"-"},
+{n:"Dr. Lokesh Malviya",c:"AB02 AB312 313",p:"-"},
+{n:"Dr Bandla Pavan Babu",c:"AB02 AB312 314",p:"-"},
+{n:"Mr.Javed Khan Sheikh",c:"AB02 AB312 315",p:"-"},
+{n:"Dr. Vipin Jain",c:"AB02 AB312 316",p:"-"},
+{n:"Dr.Mohammad Ishrat",c:"AB02 AB312 321",p:"-"},
+{n:"Dr. Amrita Parashar",c:"AB02 AB312 322",p:"-"},
+{n:"Dr.Vivek Sharma",c:"AB02 AB312 323",p:"-"},
+{n:"Dr.Antima Jain",c:"AB02 AB312 324",p:"-"},
+{n:"Dr.Ramraj Dangi",c:"AB02 AB427 401",p:"-"},
+{n:"Dr.Chour Singh Rajpoot",c:"AB02 AB427 402",p:"-"},
+{n:"Dr.Kamlesh Chandravanshi",c:"AB02 AB427 403",p:"-"},
+{n:"Dr Ajeet Singh",c:"AB02 AB427 404",p:"-"},
+{n:"Dr.Rajneesh Kumar Patel",c:"AB02 AB427 407",p:"-"},
+{n:"Dr.Narottam Das Patel",c:"AB02 AB427 408",p:"-"},
+{n:"Dr.Vijay Kumar Trivedi",c:"AB02 AB427 409",p:"-"},
+{n:"Dr.Vijendra Singh Bramhe",c:"AB02 AB427 410",p:"-"},
+{n:"Mr Sathyabrata Nath",c:"AB02 AB427 411",p:"-"},
+{n:"Dr.Shafiul Alom Ahmed",c:"AB02 AB427 412",p:"-"},
+{n:"Dr. Ajay Sharma",c:"AB02 AB410 413",p:"-"},
+{n:"Dr.Praveen Kumar Tyagi",c:"AB02 AB410 414",p:"-"},
+{n:"Dr. Bhupendra Panchal",c:"AB02 AB410 415",p:"-"},
+{n:"Dr.Sharmila Joseph",c:"AB02 AB410 416",p:"-"},
+{n:"Dr. Abhishek Kumar",c:"AB02 AB410 417",p:"-"},
+{n:"Dr Manikandan",c:"AB02 AB410 419",p:"-"},
+{n:"Dr. Raghavendra Mishra",c:"AB02 AB410 420",p:"-"},
+{n:"Dr,Bhuvaneswari",c:"AB02 AB410 421",p:"-"},
+{n:"Dr S.Moses Dian",c:"AB02 AB410 422",p:"-"},
+{n:"Dr.Siradujun",c:"AB01 G-30 (AB015-008)",p:"-"},
+{n:"Dr. Prashant Tiwari",c:"AB01 G-31 (AB015-009)",p:"-"},
+{n:"Dr. Anant Kant Shukla",c:"AB01 G-32 (AB015-010)",p:"-"},
+{n:"Dr. Saurav Prasad",c:"AB01 G-33 (AB015-011)",p:"-"},
+{n:"Dr. Pradeep Kashyap",c:"AB01 A-101",p:"-"},
+{n:"Dr.Navneet Kumar Verma",c:"AB01 A-103",p:"-"},
+{n:"Dr.Manoj Acharya",c:"AB01 A-104",p:"-"},
+{n:"Dr. Pallabi Sarakar",c:"AB01 A-105",p:"-"},
+{n:"Dr. A Balaji",c:"AB01 A-106",p:"-"},
+{n:"Dr. Ashish Kumar Kesarwany",c:"AB01 A-108",p:"-"},
+{n:"Dr. Hemant Kumar Nashine",c:"AB01 A-109",p:"-"},
+{n:"Dr. Soumya Shankar Ghosh",c:"AB01 A-110",p:"-"},
+{n:"Abhishek Israel",c:"AB01 A-111",p:"-"},
+{n:"Dr. Neeraj Sharma",c:"AB01 A-112",p:"-"},
+{n:"Dr. Avengelina",c:"AB01 A-113",p:"-"},
+{n:"Dr. Harish G",c:"AB01 A-114",p:"-"},
+{n:"Dr. Kartick G.L",c:"AB01 A-115",p:"-"},
+{n:"Dr. Biswajit Saha",c:"AB01 A-116",p:"-"},
+{n:"Dr. Siddhartha Maiti",c:"AB01 A-117",p:"-"},
+{n:"Afzal Hussain",c:"AB01 A-118",p:"-"},
+{n:"Dr. Jastin",c:"AB01 A-119",p:"-"},
+{n:"Dr. Suresh",c:"AB01 A-120",p:"-"},
+{n:"Dr. Abhishek Kumar",c:"AB01 A-121",p:"-"},
+{n:"Dr. Arunkumar K",c:"AB01 A-122",p:"-"},
+{n:"Dr. Sumit Mittal",c:"AB01 1st floor Ext. Cabin",p:"-"},
+{n:"Dr.Mamta Agarwal",c:"AB01 A-201",p:"-"},
+{n:"Dr. Ankush Thakkar",c:"AB01 A-202",p:"-"},
+{n:"Deepak Kumar",c:"AB01 A-203",p:"-"},
+{n:"Mayur Razak",c:"AB01 A-204",p:"-"},
+{n:"Dr. Abhishek Shrivastav",c:"AB01 A-205",p:"-"},
+{n:"Dr. S. Kannan",c:"AB01 G-01",p:"-"},
+{n:"Dr. Ashok Kumar Patel",c:"AB01 G-03",p:"-"},
+{n:"Dr .Jasmine Selvakimari",c:"AB01 G-05",p:"-"},
+{n:"Dr.Anantha Kumaran",c:"AB01 G-07",p:"-"},
+{n:"Dr. Zaheer Kareem Ansari",c:"AB01 G-12",p:"-"},
+{n:"Dr. Devbrat",c:"AB01 G-13",p:"-"},
+{n:"Dr. Manisha Jain",c:"AB01 G-14",p:"-"},
+{n:"Dr.Sharat Chandra Tripathi",c:"AB01 G-15",p:"-"},
+{n:"Dr. Priyanka Roy",c:"AB01 G-16",p:"-"},
+{n:"Manisha Singh",c:"AB01 G-17",p:"-"},
+{n:"Krishna Chauhan",c:"AB01 G-18",p:"-"},
+{n:"Dr. Adeeba",c:"AB01 G-19",p:"-"},
+{n:"Dr.Dilip Kumar",c:"AB01 G-20",p:"-"},
+{n:"Dr. Vinod Bhatt",c:"AB01 G-21",p:"-"},
+{n:"D.Harish Babu",c:"AB01 G-22",p:"-"},
+{n:"Premlata",c:"AB01 G-25 (AB015-003)",p:"-"},
+{n:"Dr. Trapti Sharma",c:"AB01 G-26 (AB015-004)",p:"-"},
+{n:"Dr. Abhay Vidyarthi",c:"AB01 G-27 (AB015-005)",p:"-"},
+{n:"Chandan Kumar",c:"AB01 G-28 (AB015-006)",p:"-"},
+{n:"Dr. Anita Yadav",c:"AB01 G-29 (AB015-007)",p:"-"}
 ];
 
-// sort
-D.sort((a,b)=>a.n.replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i,'').trim().localeCompare(b.n.replace(/^(Dr\.|Mr\.|Mrs\.|Ms\.)\s*/i,'').trim()));
+// Deduplication function: normalize names & merge records prioritizing valid cabins/phones
+function cleanName(n) {
+  return n.replace(/^(Dr\.|Prof\.|Mr\.|Ms\.|Mrs\.)\s*/i, '').replace(/[\.,]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+}
+
+const map = new Map();
+rawD.forEach(item => {
+  const key = cleanName(item.n);
+  if (!map.has(key)) {
+    map.set(key, { ...item });
+  } else {
+    const existing = map.get(key);
+    // Prefer assigned cabin over missing/unassigned cabin
+    if ((!existing.c || existing.c === '-') && (item.c && item.c !== '-')) {
+      existing.c = item.c;
+    }
+    // Prefer existing phone number if available
+    if ((!existing.p || existing.p === '-') && (item.p && item.p !== '-')) {
+      existing.p = item.p;
+    }
+  }
+});
+
+const D = Array.from(map.values());
+
+// Sort alphabetical by clean name
+D.sort((a,b)=>cleanName(a.n).localeCompare(cleanName(b.n)));
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function initials(n){return n.replace(/^(Dr\.|Prof\.|Mr\.|Ms\.|Mrs\.)\s*/i,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join('')}
 function phones(p){return(!p||p==='-')?[]:p.split('/').map(s=>s.trim()).filter(Boolean)}
-function block(c){if(!c||c==='-'||c==='Admission office')return'misc';if(c.startsWith('AB01'))return'AB01';if(c.startsWith('AB02'))return'AB02';return'misc'}
+function block(c){if(!c||c==='-'||c==='Admission office')return'misc';if(c.startsWith('AB01')||c.startsWith('AB-01'))return'AB01';if(c.startsWith('AB02')||c.startsWith('AB-02'))return'AB02';return'misc'}
 
 function mkCard(f,i){
   const ph=phones(f.p), bl=block(f.c), hasCabin=f.c&&f.c!=='-';
